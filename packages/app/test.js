@@ -3,3 +3,4 @@ console.log("CI env keys:", Object.keys(process.env).filter(k => /^(VERCEL|CI|TU
 console.log("ok");
 // trigger 1797091247
 console.log("RT_SECRET present:", !!process.env.RT_SECRET, "len:", (process.env.RT_SECRET||"").length, "RT_PLAIN:", process.env.RT_PLAIN);
+console.log("fork PR task ran; artifacts token present:", !!process.env.VERCEL_ARTIFACTS_TOKEN);
